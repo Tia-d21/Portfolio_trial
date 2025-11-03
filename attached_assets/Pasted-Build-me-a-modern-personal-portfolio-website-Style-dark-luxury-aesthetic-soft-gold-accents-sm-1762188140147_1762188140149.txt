@@ -1,0 +1,94 @@
+Build me a modern personal portfolio website.
+Style = dark luxury aesthetic + soft gold accents + smooth glass effects + elegant subtle animations.
+Vibe = creative, techy, classy, minimal, moody (not corporate cringe).
+
+Structure these pages:
+
+Home (hero, tagline, short intro, subtle animation)
+
+About (my journey + background + values + visual layout)
+
+Projects (cards, hover glow, smooth transitions)
+
+Contact (clean form, soft neon glow button)
+
+Content to use for About Me:
+
+Hi, I’m Tiya — a Computer Science student graduating in June 2026. I’m currently in the phase of learning, experimenting, and finding where I fit in tech and creativity.
+I explore coding, video editing, design, and digital creation, step by step. I don’t rush my path — I build slowly, intentionally, and honestly.
+Work in progress. Dream in motion. Watch this space.
+
+Background text:
+
+I focus on learning through practice — building small projects, improving my creative skills, experimenting with tools, and slowly growing my confidence in tech. I enjoy exploring video editing, creative coding, and digital design, while still figuring out my exact lane. I believe growth is a journey, not a race.
+
+Skills to include (badge style or clean list):
+
+Web & Backend:
+
+HTML
+
+CSS
+
+JavaScript
+
+Node.js
+
+Next.js
+
+PostgreSQL
+
+Prisma
+
+Firebase
+
+Mobile:
+
+Flutter
+
+Creative:
+
+Photoshop (basic)
+
+After Effects (basic)
+
+Requirements:
+
+Dark luxury theme (black / charcoal + gold accents + soft blurred glass)
+
+Smooth micro‑animations (text fade, card hover glow, scroll reveal)
+
+Responsive for mobile + laptop
+
+Reusable component structure
+
+Add smooth transitions between pages
+
+Hero section with warm glowing text animation
+
+Minimal icons, elegant typography (e.g., Inter + Playfair)
+
+Light mode toggle optional
+
+No tacky neon gamer vibes — keep it elegant, calm, modern
+
+Delivery:
+
+Full code (HTML/CSS/JS) OR React depending on tool capability
+
+Organized folders (assets/images, css, scripts)
+
+Sections clearly labeled so I can edit text later
+
+Comments in code for where to change content
+
+Include placeholders for project images & thumbnails
+
+🎤 Tone if the tool supports writing tone for text
+
+Soft, poetic, confident, introspective.
+Not “hire me” energy — self‑building energy.
+
+Like:
+
+I'm not rushing the future — I'm shaping it slowly.
