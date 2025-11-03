@@ -13,8 +13,22 @@ export default function About() {
   return (
     <div className="min-h-screen pt-24 pb-16 px-6">
       <div className="max-w-6xl mx-auto">
-        {/* Header */}
+        {/* Header with Profile Image */}
         <div className="text-center mb-16 fade-in-up">
+          {/* CONTENT: Replace this placeholder div with your actual profile image */}
+          <div className="w-32 h-32 rounded-full mx-auto mb-6 glass-card border-2 border-primary/30 overflow-hidden flex items-center justify-center">
+            <div className="w-full h-full bg-gradient-to-br from-primary/20 to-accent/20 flex items-center justify-center">
+              <span className="text-4xl text-primary/60">T</span>
+            </div>
+            {/* TODO: Add your profile image here:
+            <img 
+              src="/path-to-your-image.jpg" 
+              alt="Tiya profile" 
+              className="w-full h-full object-cover"
+            />
+            */}
+          </div>
+          
           <h1 className="font-serif text-4xl md:text-5xl font-bold mb-4">
             <span className="gradient-text">About Me</span>
           </h1>
