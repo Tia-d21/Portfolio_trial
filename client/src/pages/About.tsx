@@ -20,13 +20,13 @@ export default function About() {
             <div className="w-full h-full bg-gradient-to-br from-primary/20 to-accent/20 flex items-center justify-center">
               <span className="text-4xl text-primary/60">T</span>
             </div>
-            {/* TODO: Add your profile image here:
+            {
             <img 
-              src="/path-to-your-image.jpg" 
+              src="public/image/ene.jpg" 
               alt="Tiya profile" 
               className="w-full h-full object-cover"
             />
-            */}
+            }
           </div>
           
           <h1 className="font-serif text-4xl md:text-5xl font-bold mb-4">
